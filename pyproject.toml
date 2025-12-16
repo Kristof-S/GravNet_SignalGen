@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools >= 77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "GWsignal-simul"
+version = "0.0.3"
+description = "PBH merger induced Gravitational Wave signal simulation tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "tqdm",
+    "scipy"
+]
+license = { file = "LICENSE" }
+authors = [{ name = "Tim Schneemann", email = "tschneem@students.uni-mainz.de" }]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+license-files = ["LICEN[CS]E*"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
